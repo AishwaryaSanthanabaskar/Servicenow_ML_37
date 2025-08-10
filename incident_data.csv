@@ -1,0 +1,16 @@
+Number,Short_Description,Category,Subcategory,Priority,State,Assignment_Group,Assigned_To
+INC0001,Cannot connect to corporate VPN,Network,VPN,2,In Progress,Network Support,John Smith
+INC0002,Laptop screen flickering after update,Hardware,Laptop,3,New,Hardware Support,
+INC0003,Email not syncing on mobile device,Software,Email,4,New,Messaging Support,
+INC0004,Application crashes when submitting form,Software,Internal App,2,In Progress,App Support,Jane Doe
+INC0005,Printer not responding on 3rd floor,Hardware,Printer,3,Resolved,Hardware Support,Alex Johnson
+INC0006,Wi-Fi is slow in conference room,Network,Wi-Fi,3,New,Network Support,
+INC0007,Password reset request,Access,User Account,4,Resolved,Service Desk,Mary Lee
+INC0008,Unable to access shared drive,Access,File Share,2,In Progress,Service Desk,John Smith
+INC0009,High CPU usage on virtual server,Infrastructure,Server,1,In Progress,Server Support,Kevin Brown
+INC0010,Security alert: suspicious login detected,Security,Account Breach,1,New,Security Operations,
+INC0011,Video conferencing tool not loading,Software,Collaboration,3,New,Collaboration Support,
+INC0012,USB port not working on desktop,Hardware,Desktop,3,New,Hardware Support,
+INC0013,Cannot install required security patch,Security,Patch Management,2,In Progress,Security Operations,Alice White
+INC0014,Database connection timeout errors,Infrastructure,Database,1,New,DB Admins,
+INC0015,Phone system outage in HR department,Infrastructure,Telephony,2,In Progress,Telecom Support,
